@@ -1,0 +1,33 @@
+name: Build personal rule sets
+
+on:
+  push:
+    paths:
+      - 'Personal/rules.json'
+      - 'Personal/build.py'
+      - '.github/workflows/personal-rule-sets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: personal-rule-sets-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build client lists
+        run: python3 Personal/build.py
+      - name: Publish generated lists
+        run: |
+          git add -- Personal/shadowrocket Personal/quanx
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Build personal Shadowrocket and QuanX lists'
+          git push

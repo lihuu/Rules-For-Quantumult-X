@@ -1,0 +1,9 @@
+host, ollama.com, proxy
+host, www.iana.org, proxy
+host-suffix, github.com, proxy
+host-suffix, gitguardian.com, proxy
+host-suffix, githubusercontent.com, proxy
+host-suffix, githubassets.com, proxy
+host-suffix, github.io, proxy
+host-suffix, opencode.ai, proxy
+host-suffix, ollama.com, proxy
