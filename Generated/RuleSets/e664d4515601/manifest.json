@@ -1,0 +1,65 @@
+{
+  "coverage": {
+    "apple": {
+      "rules": 1854,
+      "unsupported": 0
+    },
+    "claude": {
+      "rules": 19,
+      "unsupported": 0
+    },
+    "geoip-cn": {
+      "rules": 9735,
+      "unsupported": 0
+    },
+    "geoip-private": {
+      "rules": 28,
+      "unsupported": 0
+    },
+    "geosite-cn": {
+      "rules": 110250,
+      "unsupported": 8
+    },
+    "geosite-private": {
+      "rules": 132,
+      "unsupported": 1
+    },
+    "openai": {
+      "rules": 34,
+      "unsupported": 0
+    },
+    "twitter": {
+      "rules": 24,
+      "unsupported": 0
+    }
+  },
+  "file_sha256": {
+    "quanx/apple.list": "3d2378da4bda393d62b921e0117b1642901acc281a99c4955dae7f36d79f853d",
+    "quanx/claude.list": "dd3d9822842a7fb2738f2c75df670d3fbae69366ed2ef7b3bc183fd61dfeb8db",
+    "quanx/geoip-cn.list": "71370e49dc91a79c8a992cca90fbbfd6698411ff42098f12558a0d30c7219d1c",
+    "quanx/geoip-private.list": "9dc0b2919c77bf7c73155c710e4862901a714b1d42963065a803766d3cb8ae3d",
+    "quanx/geosite-cn.list": "ad53557f2b77ed66db3687cb9b7321a306184ebe2a1fcdd4473fddf0729e1153",
+    "quanx/geosite-private.list": "071efbce6e99a352db649e49c055fad480327384bbfb239439a452ba9e87a679",
+    "quanx/openai.list": "71ceb1b2fd775a606869a3c45189aa9f0d4bb2a204d010c97673315afb04a806",
+    "quanx/twitter.list": "b5d199735ae31b757d404d663d77c2f41d6d7789888e0beb34769ec8611bb019",
+    "shadowrocket/apple.list": "cea3a1d9de76473b56f00c097e1d3ece4b32bd3be1829cb48d6715439a62a460",
+    "shadowrocket/claude.list": "f4894c9047dc06bc6ed233d4816d673e64fb819d372c7f0f50ae28ea2f673802",
+    "shadowrocket/geoip-cn.list": "5b9110d1df21b221b0cd771cfae9a935e8bc4b529f7ab2a1a6baa583b17f58cc",
+    "shadowrocket/geoip-private.list": "74c1d631db1b85b3f4708fbed5f2646596feac47c71a316638918c2cdcd321ed",
+    "shadowrocket/geosite-cn.list": "031acd3de7c266e52d9789a6556f3e451137ca3f15278611fe470dd5c77198d5",
+    "shadowrocket/geosite-private.list": "b3b73811228fb28440d848f1d0a94d49b78ed33a564e6d63c7335c7f19015515",
+    "shadowrocket/openai.list": "92561a278e46b560d3755c89b8c44003c9c07e74c096bfff56518be3f0dcea49",
+    "shadowrocket/twitter.list": "74f3f9f4a004ce32af096e45fdc9dcb54c781f3719d0763e2bb9778078e0256c"
+  },
+  "geodata_sha256": {
+    "geoip.dat": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
+    "geosite.dat": "807f88fbdb144a41b3fc9fcb8a9d3fdbc45dee1e6c112a232cff91dda70f4055"
+  },
+  "upstream_references": {
+    "AI": "https://raw.githubusercontent.com/limbopro/Profiles4limbo/3a5cb8fb042f5f6bd2da127863d973866e8ebb3a/AI_Platforms_qx.list",
+    "Apple": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/Apple/Apple.list",
+    "Claude": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0fa60782abfe70f58da510e90d9086136cf0d855/rule/QuantumultX/Claude/Claude.list",
+    "OpenAI": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0fa60782abfe70f58da510e90d9086136cf0d855/rule/QuantumultX/OpenAI/OpenAI.list"
+  },
+  "version": "e664d4515601"
+}

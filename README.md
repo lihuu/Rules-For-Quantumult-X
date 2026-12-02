@@ -2,6 +2,9 @@
 
 # Rules For Quantumult X (自用)| Sveir Dev.
 
+[小火箭与 Quantumult X 共用规则集订阅](Generated/RuleSets/e664d4515601/README.md)
+
+
 
 <!-- PROJECT SHIELDS -->
 
