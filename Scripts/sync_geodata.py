@@ -13,7 +13,10 @@ import subprocess
 
 UPSTREAM = "Loyalsoldier/v2ray-rules-dat"
 SITE_SETS = {"twitter": "twitter", "x": "x", "anthropic": "claude",
-             "cn": "geosite-cn", "private": "geosite-private"}
+             "cn": "geosite-cn", "private": "geosite-private",
+             "xai": "xai", "cursor": "cursor"}
+# Combined public list for the X-corp family: X/Twitter, xAI/Grok, Cursor.
+FAMILY_SETS = {"x-family": ("twitter", "x", "xai", "cursor")}
 IP_SETS = {"cn": "geoip-cn", "private": "geoip-private"}
 DOMAIN_TYPES = {0: "DOMAIN-KEYWORD", 2: "DOMAIN-SUFFIX", 3: "DOMAIN"}
 QUANX = {"DOMAIN": "host", "DOMAIN-SUFFIX": "host-suffix", "DOMAIN-KEYWORD": "host-keyword",
@@ -118,6 +121,18 @@ def export(site, ip):
         coverage[name] = {"rules": len(rules), "unsupported": omitted}
         files[f"shadowrocket/{name}.list"] = "".join(f"{kind},{value}\n" for kind, value in rules)
         files[f"quanx/{name}.list"] = "".join(f"{QUANX[kind]}, {value}, proxy\n" for kind, value in rules)
+    for name, members in FAMILY_SETS.items():
+        merged, seen = [], set()
+        for member in members:
+            for kind, value in categories[member][0]:
+                if (kind, value) not in seen:
+                    seen.add((kind, value))
+                    merged.append((kind, value))
+        if not merged:
+            raise ValueError(f"Empty family set {name}")
+        coverage[name] = {"rules": len(merged), "members": list(members)}
+        files[f"shadowrocket/{name}.list"] = "".join(f"{kind},{value}\n" for kind, value in merged)
+        files[f"quanx/{name}.list"] = "".join(f"{QUANX[kind]}, {value}, proxy\n" for kind, value in merged)
     return files, coverage
 
 
