@@ -1,0 +1,4 @@
+host, registry.ollama.ai, proxy
+host, ip.cx, proxy
+host, ip.net.coffee, proxy
+host-suffix, phncdn.com, proxy
