@@ -12,7 +12,7 @@ import subprocess
 
 
 UPSTREAM = "Loyalsoldier/v2ray-rules-dat"
-SITE_SETS = {"twitter": "twitter", "anthropic": "claude",
+SITE_SETS = {"twitter": "twitter", "x": "x", "anthropic": "claude",
              "cn": "geosite-cn", "private": "geosite-private"}
 IP_SETS = {"cn": "geoip-cn", "private": "geoip-private"}
 DOMAIN_TYPES = {0: "DOMAIN-KEYWORD", 2: "DOMAIN-SUFFIX", 3: "DOMAIN"}
