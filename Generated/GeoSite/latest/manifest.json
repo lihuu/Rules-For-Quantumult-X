@@ -5,6 +5,10 @@
       "rules": 19,
       "unsupported": 0
     },
+    "cursor": {
+      "rules": 5,
+      "unsupported": 0
+    },
     "geoip-cn": {
       "rules": 9735,
       "unsupported": 0
@@ -27,6 +31,19 @@
     },
     "x": {
       "rules": 28,
+      "unsupported": 0
+    },
+    "x-family": {
+      "members": [
+        "twitter",
+        "x",
+        "xai",
+        "cursor"
+      ],
+      "rules": 34
+    },
+    "xai": {
+      "rules": 5,
       "unsupported": 0
     }
   },
