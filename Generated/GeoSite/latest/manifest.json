@@ -24,6 +24,10 @@
     "twitter": {
       "rules": 24,
       "unsupported": 0
+    },
+    "x": {
+      "rules": 28,
+      "unsupported": 0
     }
   },
   "sha256": {
