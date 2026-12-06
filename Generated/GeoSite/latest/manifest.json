@@ -1,5 +1,5 @@
 {
-  "release": "202612042204",
+  "release": "202612052203",
   "rules": {
     "claude": {
       "rules": 19,
@@ -49,7 +49,7 @@
   },
   "sha256": {
     "geoip.dat": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
-    "geosite.dat": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4"
+    "geosite.dat": "e4be235ddc3c87ba8dae362a54dc0c2e6e95ed219387d7563b8140c33f6e1b21"
   },
   "source": "Loyalsoldier/v2ray-rules-dat"
 }
