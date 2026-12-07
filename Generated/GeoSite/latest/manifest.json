@@ -1,5 +1,5 @@
 {
-  "release": "202612052203",
+  "release": "202612062204",
   "rules": {
     "claude": {
       "rules": 19,
@@ -18,7 +18,7 @@
       "unsupported": 0
     },
     "geosite-cn": {
-      "rules": 110165,
+      "rules": 109481,
       "unsupported": 8
     },
     "geosite-private": {
@@ -49,7 +49,7 @@
   },
   "sha256": {
     "geoip.dat": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
-    "geosite.dat": "e4be235ddc3c87ba8dae362a54dc0c2e6e95ed219387d7563b8140c33f6e1b21"
+    "geosite.dat": "74b9bfa22098c8a248e20870cf7f2a720d30e6fb778a93a9dfeb57ddd2b2c450"
   },
   "source": "Loyalsoldier/v2ray-rules-dat"
 }
