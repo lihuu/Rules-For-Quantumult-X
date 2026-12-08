@@ -25,6 +25,10 @@
       "rules": 132,
       "unsupported": 1
     },
+    "github": {
+      "rules": 66,
+      "unsupported": 0
+    },
     "google-and-siri": {
       "extra_rules": 22,
       "members": [],
@@ -54,6 +58,24 @@
         "cursor"
       ],
       "rules": 116
+    },
+    "openai": {
+      "rules": 28,
+      "unsupported": 1
+    },
+    "proxy-common": {
+      "extra_rules": 22,
+      "members": [
+        "openai",
+        "claude",
+        "github",
+        "telegram"
+      ],
+      "rules": 156
+    },
+    "telegram": {
+      "rules": 21,
+      "unsupported": 0
     },
     "twitter": {
       "rules": 24,

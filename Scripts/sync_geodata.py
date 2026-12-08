@@ -13,6 +13,7 @@ import subprocess
 
 UPSTREAM = "Loyalsoldier/v2ray-rules-dat"
 SITE_SETS = {"twitter": "twitter", "x": "x", "anthropic": "claude",
+             "openai": "openai", "github": "github", "telegram": "telegram",
              "cn": "geosite-cn", "private": "geosite-private",
              "xai": "xai", "cursor": "cursor",
              "google-gemini": "google-gemini",
@@ -23,6 +24,7 @@ FAMILY_SETS = {
     "x-family": ("twitter", "x", "xai", "cursor"),
     "isp-exit": ("google-gemini", "google-deepmind", "google-play", "twitter", "x", "xai", "cursor"),
     "google-and-siri": (),
+    "proxy-common": ("openai", "claude", "github", "telegram"),
 }
 FAMILY_EXTRA_RULES = {
     "isp-exit": (
@@ -91,6 +93,7 @@ FAMILY_EXTRA_RULES = {
         ("DOMAIN", "apple-relay.akamaized.net"),
     ),
 }
+FAMILY_EXTRA_RULES["proxy-common"] = FAMILY_EXTRA_RULES["google-and-siri"]
 IP_SETS = {"cn": "geoip-cn", "private": "geoip-private"}
 DOMAIN_TYPES = {0: "DOMAIN-KEYWORD", 2: "DOMAIN-SUFFIX", 3: "DOMAIN"}
 QUANX = {"DOMAIN": "host", "DOMAIN-SUFFIX": "host-suffix", "DOMAIN-KEYWORD": "host-keyword",
