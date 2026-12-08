@@ -14,9 +14,83 @@ import subprocess
 UPSTREAM = "Loyalsoldier/v2ray-rules-dat"
 SITE_SETS = {"twitter": "twitter", "x": "x", "anthropic": "claude",
              "cn": "geosite-cn", "private": "geosite-private",
-             "xai": "xai", "cursor": "cursor"}
-# Combined public list for the X-corp family: X/Twitter, xAI/Grok, Cursor.
-FAMILY_SETS = {"x-family": ("twitter", "x", "xai", "cursor")}
+             "xai": "xai", "cursor": "cursor",
+             "google-gemini": "google-gemini",
+             "google-deepmind": "google-deepmind",
+             "google-play": "google-play"}
+# Combined public lists synced daily from upstream GeoSite + explicit DAE-aligned rules.
+FAMILY_SETS = {
+    "x-family": ("twitter", "x", "xai", "cursor"),
+    "isp-exit": ("google-gemini", "google-deepmind", "google-play", "twitter", "x", "xai", "cursor"),
+    "google-and-siri": (),
+}
+FAMILY_EXTRA_RULES = {
+    "isp-exit": (
+        # Google Account / Auth / Billing & unified Google APIs
+        ("DOMAIN", "accounts.google.com"),
+        ("DOMAIN", "myaccount.google.com"),
+        ("DOMAIN", "accounts.youtube.com"),
+        ("DOMAIN", "pay.google.com"),
+        ("DOMAIN", "payments.google.com"),
+        ("DOMAIN-SUFFIX", "googleapis.com"),
+        ("DOMAIN-SUFFIX", "clients6.google.com"),
+        # Google AI (Gemini / DeepMind / AI Studio / NotebookLM / Antigravity / Colab) & Play
+        ("DOMAIN-SUFFIX", "gemini.google.com"),
+        ("DOMAIN-SUFFIX", "bard.google.com"),
+        ("DOMAIN", "aistudio.google.com"),
+        ("DOMAIN", "makersuite.google.com"),
+        ("DOMAIN-SUFFIX", "ai.google.dev"),
+        ("DOMAIN-SUFFIX", "deepmind.google"),
+        ("DOMAIN-SUFFIX", "deepmind.com"),
+        ("DOMAIN-SUFFIX", "generativeai.google"),
+        ("DOMAIN-SUFFIX", "labs.google"),
+        ("DOMAIN-SUFFIX", "notebooklm.google.com"),
+        ("DOMAIN-SUFFIX", "notebooklm.google"),
+        ("DOMAIN-SUFFIX", "antigravity.google"),
+        ("DOMAIN", "colab.research.google.com"),
+        ("DOMAIN-SUFFIX", "colab.google"),
+        ("DOMAIN-SUFFIX", "colab.dev"),
+        ("DOMAIN-SUFFIX", "play.google.com"),
+        # Meta / Facebook / Muse
+        ("DOMAIN-SUFFIX", "facebook.com"),
+        ("DOMAIN-SUFFIX", "facebook.net"),
+        ("DOMAIN-SUFFIX", "fb.com"),
+        ("DOMAIN-SUFFIX", "fbcdn.net"),
+        ("DOMAIN-SUFFIX", "fbsbx.com"),
+        ("DOMAIN-SUFFIX", "fb.watch"),
+        ("DOMAIN-SUFFIX", "messenger.com"),
+        ("DOMAIN-SUFFIX", "m.me"),
+        ("DOMAIN-SUFFIX", "meta.com"),
+        ("DOMAIN-SUFFIX", "meta.ai"),
+        ("DOMAIN-SUFFIX", "muse.ai"),
+    ),
+    "google-and-siri": (
+        # Remaining Google core + gstatic (must precede geosite-cn)
+        ("DOMAIN-KEYWORD", "google"),
+        ("DOMAIN-SUFFIX", "gmail.com"),
+        ("DOMAIN-SUFFIX", "youtube.com"),
+        ("DOMAIN-SUFFIX", "youtu.be"),
+        ("DOMAIN-SUFFIX", "ytimg.com"),
+        ("DOMAIN-SUFFIX", "ggpht.com"),
+        ("DOMAIN-SUFFIX", "gvt1.com"),
+        ("DOMAIN-SUFFIX", "gvt2.com"),
+        ("DOMAIN-SUFFIX", "1e100.net"),
+        ("DOMAIN-SUFFIX", "gstatic.com"),
+        ("DOMAIN-SUFFIX", "googleusercontent.com"),
+        # Apple Intelligence / Siri (must precede geosite-cn)
+        ("DOMAIN", "guzzoni.apple.com"),
+        ("DOMAIN-SUFFIX", "smoot.apple.com"),
+        ("DOMAIN", "api-siri-prod.apple.com"),
+        ("DOMAIN", "gspe1-ssl.ls.apple.com"),
+        ("DOMAIN", "configuration.ls.apple.com"),
+        ("DOMAIN", "apple-relay.apple.com"),
+        ("DOMAIN", "apple-relay.cloudflare.com"),
+        ("DOMAIN", "apple-relay.fastly-edge.com"),
+        ("DOMAIN", "cp4.cloudflare.com"),
+        ("DOMAIN", "apple-relay.mask.apple-dns.net"),
+        ("DOMAIN", "apple-relay.akamaized.net"),
+    ),
+}
 IP_SETS = {"cn": "geoip-cn", "private": "geoip-private"}
 DOMAIN_TYPES = {0: "DOMAIN-KEYWORD", 2: "DOMAIN-SUFFIX", 3: "DOMAIN"}
 QUANX = {"DOMAIN": "host", "DOMAIN-SUFFIX": "host-suffix", "DOMAIN-KEYWORD": "host-keyword",
@@ -123,6 +197,10 @@ def export(site, ip):
         files[f"quanx/{name}.list"] = "".join(f"{QUANX[kind]}, {value}, proxy\n" for kind, value in rules)
     for name, members in FAMILY_SETS.items():
         merged, seen = [], set()
+        for kind, value in FAMILY_EXTRA_RULES.get(name, ()):
+            if (kind, value) not in seen:
+                seen.add((kind, value))
+                merged.append((kind, value))
         for member in members:
             for kind, value in categories[member][0]:
                 if (kind, value) not in seen:
@@ -131,6 +209,8 @@ def export(site, ip):
         if not merged:
             raise ValueError(f"Empty family set {name}")
         coverage[name] = {"rules": len(merged), "members": list(members)}
+        if name in FAMILY_EXTRA_RULES:
+            coverage[name]["extra_rules"] = len(FAMILY_EXTRA_RULES[name])
         files[f"shadowrocket/{name}.list"] = "".join(f"{kind},{value}\n" for kind, value in merged)
         files[f"quanx/{name}.list"] = "".join(f"{QUANX[kind]}, {value}, proxy\n" for kind, value in merged)
     return files, coverage

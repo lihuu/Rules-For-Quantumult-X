@@ -25,6 +25,36 @@
       "rules": 132,
       "unsupported": 1
     },
+    "google-and-siri": {
+      "extra_rules": 22,
+      "members": [],
+      "rules": 22
+    },
+    "google-deepmind": {
+      "rules": 50,
+      "unsupported": 0
+    },
+    "google-gemini": {
+      "rules": 50,
+      "unsupported": 0
+    },
+    "google-play": {
+      "rules": 8,
+      "unsupported": 2
+    },
+    "isp-exit": {
+      "extra_rules": 34,
+      "members": [
+        "google-gemini",
+        "google-deepmind",
+        "google-play",
+        "twitter",
+        "x",
+        "xai",
+        "cursor"
+      ],
+      "rules": 116
+    },
     "twitter": {
       "rules": 24,
       "unsupported": 0
