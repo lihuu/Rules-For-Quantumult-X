@@ -22,7 +22,9 @@ jobs:
         with:
           ref: main
       - name: Verify upstream data and export lists
-        run: python3 Scripts/sync_geodata.py --output Generated/GeoSite/latest
+        run: |
+          python3 Scripts/sync_geodata.py --output Generated/GeoSite/latest
+          python3 Scripts/sync_upstream_lists.py --output Generated/GeoSite/latest
       - name: Publish changed lists
         run: |
           git add -- Generated/GeoSite/latest
