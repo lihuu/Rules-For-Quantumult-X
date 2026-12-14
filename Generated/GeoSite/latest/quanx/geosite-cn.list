@@ -610,7 +610,7 @@ host-suffix, baidu, proxy
 host-suffix, anquan, proxy
 host-suffix, alipay, proxy
 host-suffix, jx09.com, proxy
-host-suffix, yaristyle.com, proxy
+host-suffix, syxb.com, proxy
 host-suffix, 00333118.com, proxy
 host-suffix, 0037wan.com, proxy
 host-suffix, 00394.net, proxy
@@ -1307,7 +1307,6 @@ host-suffix, 07bmss01426.xin, proxy
 host-suffix, 07cn.com, proxy
 host-suffix, 07cn.net, proxy
 host-suffix, 07jfrv01301.xin, proxy
-host-suffix, 07k6np0378.xin, proxy
 host-suffix, 07kacm20339.xin, proxy
 host-suffix, 07sh.com, proxy
 host-suffix, 07swz.com, proxy
@@ -1440,7 +1439,6 @@ host-suffix, 0emvvs04229.xin, proxy
 host-suffix, 0f0lj908444.xin, proxy
 host-suffix, 0f602h26461.xin, proxy
 host-suffix, 0fj5qx12422.xin, proxy
-host-suffix, 0fl1j80347.xin, proxy
 host-suffix, 0flnis04328.xin, proxy
 host-suffix, 0g1s.com, proxy
 host-suffix, 0ggw7u16311.xin, proxy
@@ -1456,7 +1454,6 @@ host-suffix, 0iwgt324206.xin, proxy
 host-suffix, 0j1oul247.xin, proxy
 host-suffix, 0j3h9616299.xin, proxy
 host-suffix, 0j783008494.xin, proxy
-host-suffix, 0jb520030.xin, proxy
 host-suffix, 0jl3h724403.xin, proxy
 host-suffix, 0k6dm96.xin, proxy
 host-suffix, 0ka.com, proxy
@@ -1465,7 +1462,6 @@ host-suffix, 0kfq5e16254.xin, proxy
 host-suffix, 0kkkkkt.com, proxy
 host-suffix, 0km5ip01196.xin, proxy
 host-suffix, 0krmre24376.xin, proxy
-host-suffix, 0kt0nm0380.xin, proxy
 host-suffix, 0l2nf218236.xin, proxy
 host-suffix, 0l7mqk1284.xin, proxy
 host-suffix, 0leb5s268.xin, proxy
@@ -1487,7 +1483,6 @@ host-suffix, 0obhhr12439.xin, proxy
 host-suffix, 0okm1a12139.xin, proxy
 host-suffix, 0olgbi04133.xin, proxy
 host-suffix, 0oo70c26213.xin, proxy
-host-suffix, 0or1h40327.xin, proxy
 host-suffix, 0p.ink, proxy
 host-suffix, 0p21iz0729.xin, proxy
 host-suffix, 0p4ips24224.xin, proxy
@@ -1903,7 +1898,7 @@ host-suffix, 122cn.net, proxy
 host-suffix, 122w.net, proxy
 host-suffix, 123-789.com, proxy
 host-suffix, 123.cc, proxy
-host-suffix, jxchaguan.com, proxy
+host-suffix, 12301.cc, proxy
 host-suffix, 1230539.com, proxy
 host-suffix, 12306.com, proxy
 host-suffix, 12306bypass.com, proxy
@@ -3292,7 +3287,7 @@ host-suffix, 235520.cc, proxy
 host-suffix, 236306.com, proxy
 host-suffix, 236400.com, proxy
 host-suffix, 236501.xyz, proxy
-host-suffix, 2366.com, proxy
+host-suffix, jxccb.com, proxy
 host-suffix, 23673.com, proxy
 host-suffix, 236z.com, proxy
 host-suffix, 2375sj.com, proxy
@@ -6487,7 +6482,6 @@ host-suffix, 5ifapiao.com, proxy
 host-suffix, 5ifit.com, proxy
 host-suffix, 5ifund.com, proxy
 host-suffix, 5igcc.com, proxy
-host-suffix, 5igcw.com, proxy
 host-suffix, 5igupiao.com, proxy
 host-suffix, 5igzw.com, proxy
 host-suffix, 5ihuish.com, proxy
@@ -14155,7 +14149,6 @@ host-suffix, be-xx.com, proxy
 host-suffix, be1775.com, proxy
 host-suffix, be90.com, proxy
 host-suffix, beadwallet.com, proxy
-host-suffix, beamweldingmachine.com, proxy
 host-suffix, beancomm.com, proxy
 host-suffix, beantechyun.com, proxy
 host-suffix, bear20.com, proxy
@@ -14573,7 +14566,6 @@ host-suffix, betaenv.com, proxy
 host-suffix, betaflare.com, proxy
 host-suffix, betahub.tech, proxy
 host-suffix, betaidc.com, proxy
-host-suffix, betaints.com, proxy
 host-suffix, betamao.me, proxy
 host-suffix, betaquantity.com, proxy
 host-suffix, betasmart.tech, proxy
@@ -16722,7 +16714,6 @@ host-suffix, bsagit.com, proxy
 host-suffix, bsbgjj.com, proxy
 host-suffix, bsbkjt.com, proxy
 host-suffix, bsbsb.cc, proxy
-host-suffix, bsbsb.xyz, proxy
 host-suffix, bsbydd.com, proxy
 host-suffix, bscabank.com, proxy
 host-suffix, bsccdn.com, proxy
@@ -20606,7 +20597,6 @@ host-suffix, chinagwy.com, proxy
 host-suffix, chinagwy.net, proxy
 host-suffix, chinagwy.org, proxy
 host-suffix, chinagwyw.org, proxy
-host-suffix, chinagzn.com, proxy
 host-suffix, chinahacker.com, proxy
 host-suffix, chinahaixun.com, proxy
 host-suffix, chinaham.com, proxy
@@ -21580,7 +21570,6 @@ host-suffix, chuxinvip.com, proxy
 host-suffix, chuxueyun.com, proxy
 host-suffix, chuyaer.com, proxy
 host-suffix, chuzhaobiao.com, proxy
-host-suffix, chvacuum.com, proxy
 host-suffix, chvoice.com, proxy
 host-suffix, chwang.com, proxy
 host-suffix, chwedu.com, proxy
@@ -30013,7 +30002,6 @@ host-suffix, e3j.co, proxy
 host-suffix, e3ol.com, proxy
 host-suffix, e4008.com, proxy
 host-suffix, e5413.com, proxy
-host-suffix, e5e333e55e5e3d.xyz, proxy
 host-suffix, e5hc.com, proxy
 host-suffix, e5n.com, proxy
 host-suffix, e600.com, proxy
@@ -32228,7 +32216,6 @@ host-suffix, fang.xin, proxy
 host-suffix, fang24k.com, proxy
 host-suffix, fang33.com, proxy
 host-suffix, fang91.com, proxy
-host-suffix, fang99.cc, proxy
 host-suffix, fang99.com, proxy
 host-suffix, fangbei.org, proxy
 host-suffix, fangcang.com, proxy
@@ -40176,7 +40163,6 @@ host-suffix, gxzljt.com, proxy
 host-suffix, gxzljx.net, proxy
 host-suffix, gxzlnm.com, proxy
 host-suffix, gxzls.com, proxy
-host-suffix, gxzlsb.net, proxy
 host-suffix, gxzm.vip, proxy
 host-suffix, gxzmlm.com, proxy
 host-suffix, gxzmrl.com, proxy
@@ -40882,7 +40868,6 @@ host-suffix, gzyowin.com, proxy
 host-suffix, gzyqwl.net, proxy
 host-suffix, gzytgf.com, proxy
 host-suffix, gzyucai.com, proxy
-host-suffix, gzyucai.net, proxy
 host-suffix, gzyxedu.net, proxy
 host-suffix, gzyxtech.com, proxy
 host-suffix, gzyycg.com, proxy
@@ -41195,7 +41180,6 @@ host-suffix, hainajc.com, proxy
 host-suffix, hainan.net, proxy
 host-suffix, hainan0898.net, proxy
 host-suffix, hainanairlines.com, proxy
-host-suffix, hainancom.com, proxy
 host-suffix, hainancp.com, proxy
 host-suffix, hainandc.com, proxy
 host-suffix, hainanfp.com, proxy
@@ -43173,7 +43157,6 @@ host-suffix, heungkong.com, proxy
 host-suffix, heuvan.com, proxy
 host-suffix, hewaner.com, proxy
 host-suffix, hewascreen.com, proxy
-host-suffix, heweather.com, proxy
 host-suffix, heweather.net, proxy
 host-suffix, hewebgl.com, proxy
 host-suffix, heweifurniture.com, proxy
@@ -47518,7 +47501,6 @@ host-suffix, hzsbz.com, proxy
 host-suffix, hzsco.com, proxy
 host-suffix, hzscxsj.com, proxy
 host-suffix, hzsdjzgs.com, proxy
-host-suffix, hzsdlrmyy.com, proxy
 host-suffix, hzsdyfzfxxx.com, proxy
 host-suffix, hzseedcorp.com, proxy
 host-suffix, hzsgjj.com, proxy
@@ -54623,11 +54605,11 @@ host-suffix, jxcar.com, proxy
 host-suffix, jxcat.com, proxy
 host-suffix, jxcb.net, proxy
 host-suffix, jxcc.com, proxy
-host-suffix, jxccb.com, proxy
-host-suffix, jxcfs.com, proxy
-host-suffix, 12301.cc, proxy
+host-suffix, 2366.com, proxy
 host-suffix, 0033.com, proxy
-host-suffix, shewang.net, proxy
+host-suffix, sigujian.com, proxy
+host-suffix, jxcsedu.com, proxy
+host-suffix, jxct.work, proxy
 host-suffix, jxcua.com, proxy
 host-suffix, jxdcnc.com, proxy
 host-suffix, jxdcost.com, proxy
@@ -55327,7 +55309,6 @@ host-suffix, kanggui.com, proxy
 host-suffix, kanghe.com, proxy
 host-suffix, kanghu.net, proxy
 host-suffix, kanghuash.com, proxy
-host-suffix, kanghuayun.com, proxy
 host-suffix, kanghui.com, proxy
 host-suffix, kanghuicy.com, proxy
 host-suffix, kanghuwang.com, proxy
@@ -57423,7 +57404,6 @@ host-suffix, laitelaide.com, proxy
 host-suffix, laituia.com, proxy
 host-suffix, laituijian.net, proxy
 host-suffix, laiwang.com, proxy
-host-suffix, laiwo.com, proxy
 host-suffix, laixi.com, proxy
 host-suffix, laixiangzuji.com, proxy
 host-suffix, laixiukeji.com, proxy
@@ -59633,7 +59613,6 @@ host-suffix, liuxue360.com, proxy
 host-suffix, liuxue86.com, proxy
 host-suffix, liuxuegang.site, proxy
 host-suffix, liuxuehr.com, proxy
-host-suffix, liuxuekw.com, proxy
 host-suffix, liuxuesmd.com, proxy
 host-suffix, liuxuetown.com, proxy
 host-suffix, liuxuewind.com, proxy
@@ -67464,7 +67443,6 @@ host-suffix, nnsupeng.com, proxy
 host-suffix, nnswdx.com, proxy
 host-suffix, nnsxd.com, proxy
 host-suffix, nnsygs.com, proxy
-host-suffix, nnsylq.com, proxy
 host-suffix, nnsymy.com, proxy
 host-suffix, nnsynldc.com, proxy
 host-suffix, nnsynqzyyy.com, proxy
@@ -68444,7 +68422,6 @@ host-suffix, okokw.com, proxy
 host-suffix, okooo.com, proxy
 host-suffix, okoooimg.com, proxy
 host-suffix, okplife.com, proxy
-host-suffix, okpush.com, proxy
 host-suffix, okr.com, proxy
 host-suffix, okrecovery.com, proxy
 host-suffix, oks.ltd, proxy
@@ -71015,7 +70992,6 @@ host-suffix, privspace.net, proxy
 host-suffix, prizesapp.com, proxy
 host-suffix, prjdrj.com, proxy
 host-suffix, prkfyy.com, proxy
-host-suffix, prnewspress.com, proxy
 host-suffix, pro001.com, proxy
 host-suffix, pro400.com, proxy
 host-suffix, proangela.com, proxy
@@ -72615,7 +72591,6 @@ host-suffix, qitian-tech.com, proxy
 host-suffix, qitianchina.com, proxy
 host-suffix, qitianpower.com, proxy
 host-suffix, qitongxq.com, proxy
-host-suffix, qituowang.com, proxy
 host-suffix, qiu-ai.com, proxy
 host-suffix, qiu630.com, proxy
 host-suffix, qiubiaoqing.com, proxy
@@ -73086,7 +73061,6 @@ host-suffix, qqtool8.com, proxy
 host-suffix, qqtouxiangzq.com, proxy
 host-suffix, qqtu8.cc, proxy
 host-suffix, qqtu8.com, proxy
-host-suffix, qqtz.com, proxy
 host-suffix, qquanquan.com, proxy
 host-suffix, qqumall.com, proxy
 host-suffix, qqurl.com, proxy
@@ -74844,7 +74818,6 @@ host-suffix, rining.com, proxy
 host-suffix, rinlink.com, proxy
 host-suffix, rinvay.cc, proxy
 host-suffix, rioalc.com, proxy
-host-suffix, riogene.com, proxy
 host-suffix, riowine.com, proxy
 host-suffix, ripic.xyz, proxy
 host-suffix, rippletek.com, proxy
@@ -75170,7 +75143,6 @@ host-suffix, rosecmsc.com, proxy
 host-suffix, rosedata.com, proxy
 host-suffix, rosefinchfund.com, proxy
 host-suffix, rosesandgold.fun, proxy
-host-suffix, roseshop.asia, proxy
 host-suffix, rosewin.com, proxy
 host-suffix, rosin-china.com, proxy
 host-suffix, rosirs-edu.com, proxy
@@ -78565,7 +78537,7 @@ host-suffix, shesoleshoes.com, proxy
 host-suffix, shetu66.com, proxy
 host-suffix, sheui.com, proxy
 host-suffix, shevdc.org, proxy
-host-suffix, jxct.work, proxy
+host-suffix, shewang.net, proxy
 host-suffix, sheweikeji.com, proxy
 host-suffix, shexcloud.com, proxy
 host-suffix, shexgrp.com, proxy
@@ -79481,7 +79453,6 @@ host-suffix, shuiguo.com, proxy
 host-suffix, shuiguobang.com, proxy
 host-suffix, shuihulu.com, proxy
 host-suffix, shuijing100.com, proxy
-host-suffix, shuijingka.com, proxy
 host-suffix, shuijingwuyu.com, proxy
 host-suffix, shuijingyibai.com, proxy
 host-suffix, shuijinshunzhuang.com, proxy
@@ -79793,7 +79764,6 @@ host-suffix, shyuanye.com, proxy
 host-suffix, shyueai.com, proxy
 host-suffix, shyueyanghospital.com, proxy
 host-suffix, shyuhuankj.com, proxy
-host-suffix, shyumin.net, proxy
 host-suffix, shyuwl.com, proxy
 host-suffix, shyuzhai.com, proxy
 host-suffix, shywly.com, proxy
@@ -79926,7 +79896,7 @@ host-suffix, signage911.com, proxy
 host-suffix, signcc.com, proxy
 host-suffix, signdo.com, proxy
 host-suffix, signinpod.com, proxy
-host-suffix, sigujian.com, proxy
+host-suffix, jxchaguan.com, proxy
 host-suffix, sihai-inc.com, proxy
 host-suffix, sihaidj.com, proxy
 host-suffix, sihaigongkao.com, proxy
@@ -81438,7 +81408,6 @@ host-suffix, sougu001.com, proxy
 host-suffix, souha.net, proxy
 host-suffix, souho.cc, proxy
 host-suffix, souho.net, proxy
-host-suffix, souiaico.com, proxy
 host-suffix, souid.com, proxy
 host-suffix, souidc.com, proxy
 host-suffix, souidc.org, proxy
@@ -81726,7 +81695,6 @@ host-suffix, sqkb.com, proxy
 host-suffix, sqklrq.com, proxy
 host-suffix, sql110.com, proxy
 host-suffix, sqlpub.com, proxy
-host-suffix, sqlsec.com, proxy
 host-suffix, sqluck.com, proxy
 host-suffix, sqmarathon.com, proxy
 host-suffix, sqmn666.com, proxy
@@ -83363,7 +83331,6 @@ host-suffix, sysxhz.com, proxy
 host-suffix, sysy.fun, proxy
 host-suffix, sysydz.net, proxy
 host-suffix, sysysjnk.com, proxy
-host-suffix, syt1000.com, proxy
 host-suffix, sytcke.com, proxy
 host-suffix, sytfgroup.com, proxy
 host-suffix, sytjcc.com, proxy
@@ -83379,7 +83346,7 @@ host-suffix, sywg.com, proxy
 host-suffix, sywgy.com, proxy
 host-suffix, sywtqc.com, proxy
 host-suffix, syx-ac.com, proxy
-host-suffix, syxb.com, proxy
+host-suffix, jxcfs.com, proxy
 host-suffix, syxidao.com, proxy
 host-suffix, syxjjsw.com, proxy
 host-suffix, syxlgame.com, proxy
@@ -85786,6 +85753,7 @@ host-suffix, the9.com, proxy
 host-suffix, theantiagingshow.com, proxy
 host-suffix, thearenacapital.com, proxy
 host-suffix, theateliercouture.com, proxy
+host-suffix, theatomdata.com, proxy
 host-suffix, thebeastshop.com, proxy
 host-suffix, thebeijingnews.com, proxy
 host-suffix, thebird-air.com, proxy
@@ -88889,7 +88857,6 @@ host-suffix, ugsnx.com, proxy
 host-suffix, ugurl.cc, proxy
 host-suffix, ugxsd.com, proxy
 host-suffix, uhabo.com, proxy
-host-suffix, uhaom.com, proxy
 host-suffix, uhaozu.com, proxy
 host-suffix, uhasadmin.com, proxy
 host-suffix, uhcmu.com, proxy
@@ -90830,7 +90797,6 @@ host-suffix, w3tt.com, proxy
 host-suffix, w3xue.com, proxy
 host-suffix, w4vwizxrvepq.com, proxy
 host-suffix, w5.com, proxy
-host-suffix, w61usi4a.org, proxy
 host-suffix, w7.cc, proxy
 host-suffix, w7000.com, proxy
 host-suffix, w918.com, proxy
@@ -98562,7 +98528,6 @@ host-suffix, xuxiang.com, proxy
 host-suffix, xuxueli.com, proxy
 host-suffix, xuxusheng.com, proxy
 host-suffix, xuyalipin.com, proxy
-host-suffix, xuyanmaoyi.com, proxy
 host-suffix, xuyechem.com, proxy
 host-suffix, xuyi.net, proxy
 host-suffix, xuyongrongmei.com, proxy
@@ -99497,7 +99462,7 @@ host-suffix, yapingtech.com, proxy
 host-suffix, yapp.com, proxy
 host-suffix, yaqilian.com, proxy
 host-suffix, yaqjyj.com, proxy
-host-suffix, jxcsedu.com, proxy
+host-suffix, yaristyle.com, proxy
 host-suffix, yarncm.com, proxy
 host-suffix, yarward.com, proxy
 host-suffix, yashili.com, proxy
@@ -99723,7 +99688,6 @@ host-suffix, ycool.com, proxy
 host-suffix, ycpack.net, proxy
 host-suffix, ycpec.com, proxy
 host-suffix, ycphkj.com, proxy
-host-suffix, ycpinke.com, proxy
 host-suffix, ycpsy.com, proxy
 host-suffix, ycqfw.net, proxy
 host-suffix, ycqin.com, proxy
@@ -102739,7 +102703,6 @@ host-suffix, yuekesoft.com, proxy
 host-suffix, yuekesoft.net, proxy
 host-suffix, yuekeyun.com, proxy
 host-suffix, yuelanxinghe.com, proxy
-host-suffix, yueleijia.xyz, proxy
 host-suffix, yueliangshi.com, proxy
 host-suffix, yuelongchina.com, proxy
 host-suffix, yuelongdzc168.com, proxy
@@ -107804,7 +107767,6 @@ host-suffix, zsucai.com, proxy
 host-suffix, zsufivehos.com, proxy
 host-suffix, zsvsz.com, proxy
 host-suffix, zswater.com, proxy
-host-suffix, zswebao.shop, proxy
 host-suffix, zswj.com, proxy
 host-suffix, zswmailbox.com, proxy
 host-suffix, zswtjt.com, proxy
