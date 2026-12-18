@@ -1,4 +1,3 @@
-host, servd-anthropic-website.b-cdn.net, proxy
 host-suffix, ant.dev, proxy
 host-suffix, anthropic.com, proxy
 host-suffix, anthropic.team, proxy
@@ -17,3 +16,4 @@ host-suffix, claudemcpcontent.com, proxy
 host-suffix, claudepages.dev, proxy
 host-suffix, claudestudio.com, proxy
 host-suffix, claudeusercontent.com, proxy
+host, servd-anthropic-website.b-cdn.net, proxy
