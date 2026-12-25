@@ -983,6 +983,7 @@ host-suffix, 37swan.com, direct
 host-suffix, 91.com, direct
 host-suffix, 911dns.cn, direct
 host-suffix, 911dns.com.cn, direct
+host-suffix, 91q.com, direct
 host-suffix, aicdn.work, direct
 host-suffix, aipage.com, direct
 host-suffix, aiqicha.cn, direct
@@ -1181,10 +1182,13 @@ host-suffix, sanguows.com, direct
 host-suffix, searchcraft.cn, direct
 host-suffix, sg.work, direct
 host-suffix, shifen.com, direct
+host-suffix, showstart.com, direct
 host-suffix, siteapp-static.com, direct
 host-suffix, smartapps.cn, direct
 host-suffix, submusic.cn, direct
 host-suffix, swan366.com, direct
+host-suffix, taihemusic.cn, direct
+host-suffix, th-music.com, direct
 host-suffix, tieba.com, direct
 host-suffix, tiebaimg.com, direct
 host-suffix, tradaquan.com, direct
