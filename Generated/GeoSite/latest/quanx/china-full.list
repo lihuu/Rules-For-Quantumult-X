@@ -10533,6 +10533,10 @@ host-suffix, allptt.com, direct
 host-suffix, allrace.com, direct
 host-suffix, allred.vip, direct
 host-suffix, allsafeip.com, direct
+host-suffix, allsaints.group, direct
+host-suffix, allsaints.site, direct
+host-suffix, allsaints.tv, direct
+host-suffix, allsaintsm.com, direct
 host-suffix, allsaintsmusic.com, direct
 host-suffix, allschool.com, direct
 host-suffix, allschoolcdn.com, direct
@@ -11778,6 +11782,9 @@ host-suffix, aso100.com, direct
 host-suffix, aso114.com, direct
 host-suffix, aso120.com, direct
 host-suffix, asoasm.com, direct
+host-suffix, asofme.com, direct
+host-suffix, asofone.com, direct
+host-suffix, asofone.xyz, direct
 host-suffix, asosde.com, direct
 host-suffix, asosoaiid.com, direct
 host-suffix, asp168.com, direct
@@ -28358,6 +28365,7 @@ host-suffix, doubaninfo.com, direct
 host-suffix, doubanio.com, direct
 host-suffix, doubao-dev.com, direct
 host-suffix, doubao.com, direct
+host-suffix, doubao.link, direct
 host-suffix, doubaoapps.com, direct
 host-suffix, doubaocdn.com, direct
 host-suffix, doubaozhidao.com, direct
@@ -55157,6 +55165,7 @@ host-suffix, kdcloud.com, direct
 host-suffix, kdclub.net, direct
 host-suffix, kdcnu.com, direct
 host-suffix, kdf.ink, direct
+host-suffix, kdgalaxy.com, direct
 host-suffix, kdgcsoft.com, direct
 host-suffix, kdhaf.com, direct
 host-suffix, kdhj-edu.net, direct
@@ -71706,6 +71715,7 @@ host-suffix, qianwa.com, direct
 host-suffix, qianwanku.com, direct
 host-suffix, qianwen.com, direct
 host-suffix, qianwenai.com, direct
+host-suffix, qianwenaiapi.com, direct
 host-suffix, qianxiangbank.com, direct
 host-suffix, qianxibj.net, direct
 host-suffix, qianximiye.com, direct
@@ -85106,6 +85116,7 @@ host-suffix, tencentcloudga030.net, direct
 host-suffix, tencentcloudipv6.com, direct
 host-suffix, tencentcloudlab.com, direct
 host-suffix, tencentcloudlive.com, direct
+host-suffix, tencentcloudmaas.com, direct
 host-suffix, tencentcloudmarket.com, direct
 host-suffix, tencentcloudmq.com, direct
 host-suffix, tencentcloudns.com, direct

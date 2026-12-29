@@ -51,6 +51,7 @@ host-suffix, notebook.google, proxy
 host-suffix, notebook.google.com, proxy
 host-suffix, opal.google, proxy
 host-suffix, opal.google.com, proxy
+host-suffix, stitch.google.com, proxy
 host-suffix, stitch.withgoogle.com, proxy
 host, aicode.clients.google.com, proxy
 host, aicode.clients6.google.com, proxy
@@ -81,6 +82,7 @@ host, notebooklm-pa.googleapis.com, proxy
 host, notebooklm.googleapis.com, proxy
 host, proactivebackend-pa.googleapis.com, proxy
 host, robinfrontend-pa.googleapis.com, proxy
+host, stitch.googleapis.com, proxy
 host, webchannel-alkalimakersuite-pa.clients.google.com, proxy
 host, webchannel-alkalimakersuite-pa.clients6.google.com, proxy
 host-suffix, googleplay.com, proxy
@@ -114,6 +116,7 @@ host-suffix, twttr.net, proxy
 host-suffix, twvid.com, proxy
 host-suffix, vine.co, proxy
 host-suffix, x.com, proxy
+host, o30969.ingest.us.sentry.io, proxy
 host-suffix, grok.com, proxy
 host-suffix, grokbot.com, proxy
 host-suffix, grokipedia.com, proxy
