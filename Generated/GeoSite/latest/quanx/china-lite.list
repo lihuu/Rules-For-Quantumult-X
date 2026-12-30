@@ -985,6 +985,7 @@ host-suffix, 911dns.cn, direct
 host-suffix, 911dns.com.cn, direct
 host-suffix, 91q.com, direct
 host-suffix, aicdn.work, direct
+host-suffix, aipage.cn, direct
 host-suffix, aipage.com, direct
 host-suffix, aiqicha.cn, direct
 host-suffix, aiqicha.com, direct
@@ -1031,6 +1032,7 @@ host-suffix, baiduwebgame.com, direct
 host-suffix, baiduxiaodai.cn, direct
 host-suffix, baiduxiaodai.com, direct
 host-suffix, baiduyangguang.org, direct
+host-suffix, baiduyijian.com, direct
 host-suffix, baiduyuncdn.cn, direct
 host-suffix, baiduyuncdn.com, direct
 host-suffix, baiduyuncdn.net, direct
@@ -1088,6 +1090,7 @@ host-suffix, clouda.com, direct
 host-suffix, cloudajs.org, direct
 host-suffix, combofin.com, direct
 host-suffix, content4ads.com, direct
+host-suffix, cysuo.com, direct
 host-suffix, daoru.in, direct
 host-suffix, data-schema.org.cn, direct
 host-suffix, dlnel.com, direct

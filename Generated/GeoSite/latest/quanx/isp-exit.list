@@ -43,6 +43,7 @@ host-suffix, g.ai, proxy
 host-suffix, gemini.google, proxy
 host-suffix, gemini.gstatic.com, proxy
 host-suffix, gemma.ai, proxy
+host-suffix, google.ai, proxy
 host-suffix, jules.google, proxy
 host-suffix, jules.google.com, proxy
 host-suffix, labs.google.com, proxy
@@ -116,6 +117,7 @@ host-suffix, twttr.net, proxy
 host-suffix, twvid.com, proxy
 host-suffix, vine.co, proxy
 host-suffix, x.com, proxy
+host, ads-api.twitter.com, proxy
 host, o30969.ingest.us.sentry.io, proxy
 host-suffix, grok.com, proxy
 host-suffix, grokbot.com, proxy

@@ -1,5 +1,5 @@
 {
-  "release": "202612290344",
+  "release": "202612300323",
   "rules": {
     "claude": {
       "rules": 19,
@@ -18,7 +18,7 @@
       "unsupported": 0
     },
     "geosite-cn": {
-      "rules": 108549,
+      "rules": 108564,
       "unsupported": 3
     },
     "geosite-private": {
@@ -26,8 +26,8 @@
       "unsupported": 1
     },
     "github": {
-      "rules": 64,
-      "unsupported": 0
+      "rules": 44,
+      "unsupported": 1
     },
     "google-and-siri": {
       "extra_rules": 22,
@@ -35,11 +35,11 @@
       "rules": 22
     },
     "google-deepmind": {
-      "rules": 63,
+      "rules": 64,
       "unsupported": 0
     },
     "google-gemini": {
-      "rules": 63,
+      "rules": 64,
       "unsupported": 0
     },
     "google-play": {
@@ -57,7 +57,7 @@
         "xai",
         "cursor"
       ],
-      "rules": 129
+      "rules": 131
     },
     "openai": {
       "rules": 29,
@@ -71,18 +71,18 @@
         "github",
         "telegram"
       ],
-      "rules": 156
+      "rules": 136
     },
     "telegram": {
       "rules": 22,
       "unsupported": 0
     },
     "twitter": {
-      "rules": 25,
+      "rules": 26,
       "unsupported": 0
     },
     "x": {
-      "rules": 29,
+      "rules": 30,
       "unsupported": 0
     },
     "x-family": {
@@ -92,7 +92,7 @@
         "xai",
         "cursor"
       ],
-      "rules": 35
+      "rules": 36
     },
     "xai": {
       "rules": 5,
@@ -101,7 +101,7 @@
   },
   "sha256": {
     "geoip.dat": "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc",
-    "geosite.dat": "ec84273c9e8512618f0d0afd3b582034b35748b64d903990ba48eb7e9af694dd"
+    "geosite.dat": "24de91c4c32051e2f8425a6596b3575374b3afe5a1fd22379d394451d78c977e"
   },
   "source": "Loyalsoldier/v2ray-rules-dat"
 }
